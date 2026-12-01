@@ -106,7 +106,7 @@
   .passages .pf-sec.pf-ed-r::before { content: 'R'; }
   .passages .pf-sec.pf-ed-f::before { content: 'F'; }
   .passages .pf-sec.pf-ed-m::before { content: 'M'; }
-  .passages .pf-sec.pf-ed-e::before { content: 'M/A'; }
+  .passages .pf-sec.pf-ed-e::before { content: 'MECW'; }
   .passages .pf-cell { flex-direction: row; flex-wrap: wrap; align-items: baseline; gap: 2px 0.75rem; padding: 0.3rem 0.75rem; }
   .passages .pf-cell { border-top: 0; }
   .passages .pf-cell.pf-first { border-top: 1px solid var(--pf-border); padding-top: 0.5rem; }

@@ -15,7 +15,7 @@
     { key: 'r', slug: 'reitter', name: 'Reitter', sub: 'Princeton (2024)', p: 'p.' },
     { key: 'f', slug: 'fowkes', name: 'Fowkes', sub: 'Penguin (1976)', p: 'p.' },
     { key: 'm', slug: 'mew23', name: 'MEW 23', sub: 'Dietz', p: 'S.' },
-    { key: 'e', slug: 'mecw', name: 'Moore/Aveling', sub: 'MECW 35 (1887 [1996])', p: 'p.' }
+    { key: 'e', slug: 'mecw', name: 'MECW 35', sub: 'Lawrence & Wishart (1996)', p: 'p.' }
   ];
   var BY_KEY = {}, BY_SLUG = {};
   EDS.forEach(function (e) { BY_KEY[e.key] = e; BY_SLUG[e.slug] = e; });
