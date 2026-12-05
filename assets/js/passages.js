@@ -1,12 +1,7 @@
 /* Capital, Volume 1: passage finder.
  *
  * Given a page (and optionally a paragraph) in one edition, shows where the
- * same passage is in the others. The data (assets/data/capital-passages.json)
- * holds coordinates only: it is written by paratools/build_public.py from the
- * local reader's data, so corrections made there carry over.
- *
- * Paragraphs are counted per page; a paragraph carried over from the previous
- * page is ¶1. Links use the same form as the local reader: #fowkes/235/3.
+ * same passage is in the others.
  */
 (function () {
   'use strict';
